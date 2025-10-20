@@ -9,12 +9,15 @@ env/
 .venv/
 .env/
 
+
 .ipynb_checkpoints/
+
 
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
 
 .env
 *.env
